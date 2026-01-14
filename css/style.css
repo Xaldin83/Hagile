@@ -1,0 +1,494 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+a{
+    transition: all 0.3s ease-in-out;
+}
+
+a:hover{
+    transition: all 0.3s ease-in-out;
+    opacity: 0.7;
+}
+
+img{
+    max-width: 100%;
+}
+
+textarea{resize: none;
+padding: 10px;}
+
+/* Header */
+
+header{
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+#menu{
+    display: none;
+}
+
+header>div{
+    max-width: 1440px;
+    flex-wrap: wrap;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+}
+
+header ul{
+    display: flex;
+    list-style: none;
+    flex-wrap: wrap;
+    padding: 0;
+    gap: 40px;
+    margin-right: 10px;
+}
+
+header a{
+    color: black;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+header #Accueil{
+    color: #F17124;
+}
+
+header>div img{
+    max-width: 130px;
+    max-height: 50px;
+    margin-left: 10px;
+}
+
+/* Main */
+
+main{
+    flex-wrap: wrap;
+}
+
+main>#presentation{
+    background-color: #FAFAFA;
+}
+
+main>#presentation>div{
+    display: grid;
+    max-width: 1440px;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+    margin: 100px auto;
+}
+
+main>#presentation article{
+    align-items: center;
+    margin: auto;
+    padding: 0 10px;
+}
+
+main>#presentation h1{
+    font-size: 53px;
+    color: #F17124;
+    font-weight:600;
+    font-family: "Kanit", sans-serif;
+    text-transform: uppercase;
+}
+
+main>#presentation p{
+    width: 80%;
+    font-size: 24px;
+    padding: 30px 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+main>#presentation a{
+    color: #F17124;
+    text-decoration: none;
+    border: 1px solid #F17124;
+    border-radius: 30px;
+    padding: 11px 41px;
+}
+
+main>div{
+    margin: 100px;
+}
+
+main>div>img{
+    max-width: 100%;
+    margin: auto;
+    align-items: center;
+    display: flex;
+}
+
+main>.txt{
+    background-color: #F17124;
+    height: 330px;
+    display: flex;
+}
+
+main>.txt>p{
+    color: white;
+    text-align: center;
+    margin: auto;
+    max-width: 1148px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 23px;
+}
+
+main>#demarche{
+    margin: auto;
+}
+main>#demarche>div{
+    max-height: fit-content;
+    display: grid;
+    margin: auto;
+    grid-template-columns: repeat(3,1fr);
+    max-width: 1440px;
+    
+    gap: 10px;
+    padding: 50px
+}
+
+
+main>#demarche>div>article{
+    align-items: left;
+    padding: 40px;
+}
+
+main>#demarche>div>.article1>h2{
+    color: #F17124;
+    font-size: 31px;
+    font-family: "Kanit", sans-serif;
+    font-weight: 300;
+    padding: 10px 36px;  
+    margin-bottom: 20px;
+    text-transform: uppercase;
+
+}
+
+.article1{
+    background-image: url("../img/number1.png");
+    background-size: 100px;
+    background-repeat: no-repeat; 
+}
+
+main>#demarche>div>.article2>h2{
+    color: #F17124;
+    font-size: 31px;
+    font-family: "Kanit", sans-serif;
+    font-weight: 300;
+    padding: 10px 36px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.article2{
+    background-image: url("../img/number2.png");
+    background-size: 100px;
+    background-repeat: no-repeat;
+}
+
+main>#demarche>div>.article3>h2{
+    color: #F17124;
+    font-size: 31px;
+    font-family: "Kanit", sans-serif;
+    font-weight: 300;
+    padding: 10px 36px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.article3{
+    background-image: url("../img/number3.png");
+    background-size: 100px;
+    background-repeat: no-repeat;
+}
+
+
+main>#demarche>div p{
+    font-size: 16px;
+    margin: auto;
+    align-items: center;
+}
+
+main>.sun{
+    margin: auto;
+    background-image: url("../img/Sun.jpg");
+    background-repeat: no-repeat;
+    background-position: top;
+    background-attachment: fixed;
+    background-size:cover;
+    max-height: 482px;
+    /* max-width: 1500px; */
+}
+
+.sun>div{
+    max-width: 100%;
+    background-color:rgba(0, 0, 0, 0.5);
+    }
+
+.sun>div>div{
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: auto;
+    padding: 10px;
+    max-width: 1500px;
+
+}
+
+.sun>div>div>p{
+    opacity: 0%;
+}
+
+main>.sun article{
+
+    margin: auto;
+    max-width: 100%;
+    padding: 100px;
+    padding-left: 150px;
+    align-content:space-evenly;
+
+}
+main>.sun article>p{
+    color: rgb(255, 255, 255);
+    font-size: 24px;
+    text-align: left;
+    padding-bottom: 50px;
+}
+
+main>.sun article>a{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 30px;
+    padding: 11px 41px;
+}
+
+
+
+/* Main Formulaire contact */
+
+#formulaire{
+    flex-wrap: wrap;
+    margin: auto;
+    display: flex;
+}
+
+#formulaire>div{
+    margin:50px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+#formulaire>div>article{
+    margin: 0 auto;
+    background-color: #343A40;
+    background-size: cover;
+    max-width: 580px;
+    max-height: fit-content;
+    padding: 20px;
+}
+
+
+#formulaire p,label,input, form>p{
+    color: white;
+    font-size: 18px;
+}
+
+#formulaire a{
+    color: #F17124;
+    text-decoration: none;
+    margin: 10px;
+}
+
+#formulaire h2{
+    color: #F17124;
+}
+
+#formulaire>div>article>form>div>input,textarea{
+    color: white;
+    border: 1px solid white;
+    background-color: #343A40;
+    border-radius: 30px; 
+    max-width: 560px;
+    line-height: 20px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+
+#formulaire>div>article>form{
+    margin-bottom: 25px;
+}
+
+#formulaire>div>article>form>div{
+    margin-top: 20px;   
+}
+
+#formulaire>div>article>form>div>input, textarea{
+    padding: 10px;
+}
+
+.protection{
+    display: flex;
+}
+
+#condition{
+    line-height: 25px;
+    margin-bottom: 10px;
+    margin-top: 0;
+}
+
+#formulaire .Envoyer{
+    margin-top: 10px;
+    border: #F17124 1px solid;
+    color: #F17124;
+    background-color: #343A40;
+    border-radius: 30px;
+    padding:  1px 25px;
+    &:hover{
+        opacity: 0.7;
+    }
+}
+
+
+#contact_direct p{
+    font-size: 16px;
+    line-height: 20px;
+    margin-top: 20px;
+}
+
+#contact_direct a{
+    font-size: 20px;
+}
+
+/* Footer */
+
+footer{
+    flex-wrap: wrap;
+    background-color: #EFEFEF;
+}
+
+footer *{
+    color: #F17124;
+    font-size: 14px;
+}
+
+footer>p{
+    max-width: 1880px;
+    margin: auto;
+    align-items: center;
+    text-align: center;
+    padding: 10px 0;
+}
+
+footer>p>a{
+    color: #F17124;
+    text-decoration: none;
+}
+
+
+
+@media screen and (max-width:1024px) {
+
+    header>div>nav{
+        display: none;
+    }
+
+    #menu{
+        display: flex;
+    }
+
+    main>#demarche>div{
+        grid-template-columns: 1fr ;
+    }
+
+    .sun>div>div{
+        grid-template-columns: 1fr;
+    }
+    #formulaire>div{
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width:767px){
+
+    main>#presentation div{
+        grid-template-columns: 1fr;
+    }
+
+    main>#presentation img{
+        margin-top: 10px;
+    }
+
+   .sun>div{
+        grid-template-columns: 1fr ;
+        }
+
+
+    main>#demarche>div{
+        grid-template-columns: 1fr;
+        padding: 0;
+    }
+
+    main>#demarche>div>article{
+        padding: 10px 0;
+    }
+
+    #formulaire{
+        padding: auto;
+    }
+
+    #formulaire>div>article>form>div{
+        display: grid;
+    }
+
+    #formulaire input{
+        width: 90%;
+    } 
+
+    #formulaire label{
+        margin-left: 10px;
+    }
+
+    #formulaire #condition{
+        display: list-item;
+    }
+
+    #formulaire .Envoyer{
+    padding: 0 10px;
+    }
+
+    #formulaire>div{
+        grid-template-columns: 1fr;
+    }
+
+    .protection{
+        padding-top: 10px;
+    }
+
+    #formulaire>div>article{
+        display: block;
+        padding: 10px 0;
+    }
+
+    main>.sun article {
+        padding: 0;
+    }
+
+    main>.txt {
+        padding-bottom: 40px;
+    }
+
+    main>div{
+        margin: 10%;
+    }
+}
